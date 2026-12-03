@@ -14,7 +14,6 @@ count = [[0, i] for i in range(n+1)]
 for num in T:
     count[num][0]+=1
 
-
 count.sort(reverse = True)
 print(count)
 
